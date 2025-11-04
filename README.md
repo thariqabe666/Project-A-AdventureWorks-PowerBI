@@ -106,5 +106,4 @@ Organizational policies restrict the use of the `Publish to web (public)` featur
 3.  If prompted, update the data source credentials in Power BI to point to your local SQL Server instance (e.g., `localhost\SQLEXPRESS`).
 
 
-```
-```
+
